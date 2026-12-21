@@ -3935,19 +3935,6 @@ setTimeout(initSvcGalleries,800);
     <!-- ALL GALLERIES TAB -->
     <div id="tab-galleries">
 
-      <!-- Featured Gallery — Fashion Runway Photos -->
-      <div id="swim-week-section" class="gallery-section" style="display:none;background:var(--espresso);padding:3rem 2rem;">
-        <p class="section-label" style="color:var(--gold-lt);text-align:center;">Featured Work</p>
-        <h2 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.8rem,4vw,3rem);color:var(--warm-white);text-align:center;margin-bottom:.5rem;">Miami <em style="color:var(--gold-lt)">Swim Week</em></h2>
-        <p style="color:var(--stone);text-align:center;font-size:.85rem;margin-bottom:2rem;">Runway Coverage</p>
-        <div id="featuredRefreshWrap" style="display:none;text-align:center;margin-bottom:1rem;">
-          <button id="featuredRefreshBtn" onclick="refreshFeaturedGallery()" style="background:var(--gold);color:var(--espresso);border:none;padding:.5rem 1.2rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;border-radius:3px;font-weight:600;">↻ Refresh Gallery</button>
-        </div>
-        <div id="featuredGalleryGrid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:4px;max-width:1200px;margin:0 auto;"></div>
-        <div id="featuredGalleryLoader" style="text-align:center;padding:2rem;color:var(--stone);font-size:.85rem;">Loading gallery...</div>
-        <script>if(typeof loadFeaturedGallery === 'function') loadFeaturedGallery();</script>
-      </div>
-
       <div class="gallery-section">
         <h2>Active Client Galleries</h2>
         <div class="galleries-grid" id="galleriesGrid">
@@ -4012,7 +3999,6 @@ setTimeout(initSvcGalleries,800);
 
               <div style="margin-top:1.2rem;border-top:1px solid rgba(200,191,176,.1);padding-top:1rem;">
                 <p style="font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:.8rem;">Featured Gallery</p>
-                <button id="toggle-swimWeek" onclick="window.toggleSwimWeek()" style="width:100%;padding:.6rem 1rem;font-family:'Jost',sans-serif;font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;border:none;color:#fff;cursor:pointer;background:#3a3028;margin-top:.3rem;">👁 Hide Swim Week Gallery</button>
               </div>
 
               <div style="margin-top:1.5rem;border-top:1px solid rgba(200,191,176,.1);padding-top:1rem;">
